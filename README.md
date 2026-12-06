@@ -7,7 +7,7 @@ A Fortnite private-server backend built with **Bun, TypeScript, Express, and Mon
 Storm Backend brings authentication, player profiles, cloud storage, the item shop, V-Bucks rewards, Arena rankings, matchmaking, and Discord integration together in one project.
 
 > [!TIP]
-> Need help? Join the [Discord server](https://discord.gg/MCDGDH9nbR). If this project is useful, please star the repository — it helps support future improvements.
+> Need help? Join the [Discord server](https://discord.gg/oldmp). If this project is useful, please star the repository — it helps support future improvements.
 
 > [!WARNING]
 > Back up your configuration before making changes. Never publish API keys, tokens, passwords, or other secrets. Use the project responsibly and respect applicable terms of service.
